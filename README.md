@@ -43,17 +43,17 @@
 ⭐ “Consistency in coding + practice = professional developer.”
 
 
-**Wisdomvic/Wisdomvic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Wisdomvic/Wisdomvic** is a ✨ _special_ ✨ repository because its `README.md`
 
-Here are some ideas to get you started:
+Here are some ideas about me:
 
 - 🔭 I’m currently working on Becoming a Full stack developer
 - 🌱 I’m currently learning javascript
-- 👯 I’m looking to collaborate on ...
+- 👯 I’m looking to collaborate on different project with other developers
 - 🤔 I’m looking for help from my fellow web developer to improve
 - 💬 Ask me about what to improve on
 - 📫 How to reach me: message me on my twitter or linkedin 
-- ⚡ Fun fact: Just ove education what educates me on my field
+- ⚡ Fun fact: Just love education what educates me on my field
 
 ### 🛠️ Tech Stack
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
